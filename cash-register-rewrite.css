@@ -1,0 +1,241 @@
+/* font imports */
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=VT323&display=swap');
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* colours and fonts */
+
+:root {
+    /* colours */
+    --green: #00FF00;
+    --dark-grey: #232323;
+    --light-grey: #b2b2b2;
+    /* font families */
+    --plex-mono: 'IBM Plex Mono', monospace;
+    --vt323: 'VT323', monospace;
+}
+
+html {
+    height: 100vh;
+}
+
+body {
+    font-family: var(--plex-mono);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: black;
+    height: 100vh;
+}
+
+.register-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    width: 320px;
+}
+
+/* screen container */
+
+.screen-container {
+    background-color: black;
+    border: 10px solid var(--light-grey);
+    width: 220px;
+}
+.screen {
+    background-color: var(--dark-grey);
+    border: 3.5px solid var(--green);
+    padding: 10px;
+    color: var(--green);
+    text-align: right;
+    font-family: var(--vt323);
+    font-size: 1.5rem;
+}
+
+#cash {
+    position: absolute;
+    opacity: none;
+    pointer-events: none;
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+}
+
+.separator {
+    background-color: var(--light-grey);
+    height: 30px;
+    width: 40px;
+    align-self: center;
+}
+
+/* buttons container */
+
+.btns-container {
+    background-color: var(--light-grey);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 25px;
+    width: 320px;
+}
+
+.number-cid-btns-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border: 2px solid var(--green);
+    background-color: var(--dark-grey);
+    height: 235px;
+    width: 300px;
+}
+
+.btn-row {
+    margin: 15px;
+}
+
+.btn {
+    padding: 7px;
+    font-family: var(--plex-mono);
+    font-weight: 500;
+    font-size: 1rem;
+    background-color: var(--light-grey);
+    border: none;
+    border-radius: 2px;
+}
+
+#cid-btn {
+    font-family: var(--plex-mono);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 15px 15px 15px 0;
+    writing-mode: vertical-lr;
+    text-orientation: upright;
+    background-color: var(--light-grey);
+    border: none;
+    border-radius: 2px;
+    height: 187px;
+}
+
+#transaction-btn {
+    font-family: var(--plex-mono);;
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 3px 10px;
+    margin-block: 15px;
+    background-color: var(--dark-grey);
+    color: var(--light-grey);
+    border: none;
+    border-radius: 2px;
+    width: 157.4px;
+}
+
+.btn:hover,
+#cid-btn:hover {
+    cursor: pointer;
+    background-color: #8d8d8d;
+}
+
+#transaction-btn:hover {
+    cursor: pointer;
+    background-color: #333333;
+}
+
+/* change screen container */
+
+#change-screen {
+    text-align: right;
+    padding: 7px 5px;
+    font-family: var(--vt323);
+    font-size: 1.2rem;
+    line-height: 20px;
+    color: var(--green);
+    border-left: 2px solid var(--green);
+    width: 137px;
+    height: 235px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+}
+
+#change-due {
+    white-space: pre-line;
+}
+
+/* drawer container */
+
+.drawer-container {
+    background-color: var(--light-grey);
+    border-left: 30px solid black;
+    border-right: 30px solid black;
+    border-bottom: 5px solid black;
+    border-top: 10px solid black;
+    width: 290px;
+}
+
+/* lock container */
+
+.lock {
+    margin-block: 7px;
+    height: 27px;
+    opacity: 100;
+    transition: height 0.3s ease-in, opacity 0s;
+}
+
+.lock.hidden {
+    height: 0;
+    opacity: 0;
+}
+
+.lock-top {
+    height: 16px;
+    width: 16px;
+    background-color: var(--dark-grey);
+    margin: 0 auto;
+    border-radius: 50%;
+}
+
+.lock-bottom {
+    height: 15px;
+    width: 8px;
+    background-color: var(--dark-grey);
+    margin: -2px auto;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+#cash-in-drawer {
+    text-align: right;
+    padding: 0 15px;
+    border-top: 2px solid var(--dark-grey);
+    height: 0;
+    overflow: hidden;
+    transition: height 0.5s ease-in-out;
+}
+
+#cash-in-drawer.show {
+    height: 260px;
+    padding: 10px 15px;
+}
+
+.cid {
+    font-weight: 600;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.cid-total {
+    font-weight: bold;
+    border-top: 1px solid black;
+    margin-top: 10px;
+    padding-top: 10px;
+    text-align: right;
+}

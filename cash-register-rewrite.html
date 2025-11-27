@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Cash Register</title>
+        <link rel="stylesheet" href="cash-register-rewrite.css">
+    </head>
+    <body>
+        <!-- cash register container -->
+        <div class="register-container">
+            <!-- register screen -->
+            <div class="screen-container">
+                <div class="screen">
+                    <div class="price-total">
+                        <p>Total: <span id="price"></span></p>
+                    </div>
+                    <div class="customer-cash">
+                        <p>Cash: <span id="cash-received"></span></p>
+                    </div>
+                    <div class="change">
+                        <p>Change: <span id="change"></span></p>
+                    </div>
+                </div>
+            </div>
+            <!-- separation of the screen from buttons -->
+            <div class="separator"></div>
+            <!-- buttons container -->
+            <div class="btns-container">
+                <div class="number-cid-btns-container">
+                    <div class="number-btns-container">
+                        <div class="btn-row">
+                            <button type="button" class="btn" id="seven" value="7" data-type="number">7</button>
+                            <button type="button" class="btn" id="eight" value="8" data-type="number">8</button>
+                            <button type="button" class="btn" id="nine" value="9" data-type="number">9</button>
+                        </div>
+                        <div class="btn-row">
+                            <button type="button" class="btn" id="four" value="4" data-type="number">4</button>
+                            <button type="button" class="btn" id="five" value="5" data-type="number">5</button>
+                            <button type="button" class="btn" id="six" value="6" data-type="number">6</button>
+                        </div>
+                        <div class="btn-row">
+                            <button type="button" class="btn" id="one" value="1" data-type="number">1</button>
+                            <button type="button" class="btn" id="two" value="2" data-type="number">2</button>
+                            <button type="button" class="btn" id="three" value="3" data-type="number">3</button>
+                        </div>
+                        <div class="btn-row">
+                            <button type="button" class="btn" id="zero" value="0" data-type="number">0</button>
+                            <button type="button" class="btn" id="dot" value="." data-type="number">.</button>
+                            <button type="button" class="btn" id="clear" value="C" data-type="action">C</button>
+                        </div>
+                    </div>
+                    <button type="button" id="cid-btn" value="CID">CID</button>
+                    <!-- screen to display change given -->
+                    <div id="change-screen">
+                        <p id="change-due"></p>
+                    </div>
+                </div>
+                <button type="button" id="transaction-btn" value="trans">Transaction</button>
+            </div>
+            <!-- drawer container -->
+            <div class="drawer-container">
+                <!-- lock container -->
+                <div class="lock">
+                    <div class="lock-top"></div>
+                    <div class="lock-bottom"></div>
+                </div>
+                <!-- cash in drawer container -->
+                <div id="cash-in-drawer"></div>
+            </div>
+        </div>
+        <script src="cash-register-rewrite.js"></script>
+    </body>
+</html>
